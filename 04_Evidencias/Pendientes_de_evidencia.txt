@@ -1,0 +1,7 @@
+Pendientes personales antes de entregar:
+1. Ejecutar el archivo en el entorno de trabajo del estudiante y guardar captura.
+2. Crear repositorio público en GitHub y subir el .py.
+3. Grabar sustentación de máximo 10 minutos y publicarla en YouTube.
+4. Pegar las URL reales de GitHub y YouTube en el informe y regenerar el ZIP.
+La ejecución incluida en el informe es una validación del archivo en el entorno de preparación;
+no reemplaza las evidencias personales solicitadas por la UNAD.

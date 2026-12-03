@@ -1,0 +1,12 @@
+flowchart TD
+ A([Inicio]) --> B[Definir matriz con cuatro recursos]
+ B --> C[Recorrer la matriz con for]
+ C --> D[Calcular total semanal con una función]
+ D --> E{¿Total mayor a 40?}
+ E -- Sí --> F[Clasificar: Sobretiempo]
+ E -- No --> G[Clasificar: Horario estándar]
+ F --> H[Mostrar nombre, total y clasificación]
+ G --> H
+ H --> I{¿Hay más recursos?}
+ I -- Sí --> C
+ I -- No --> J([Fin])

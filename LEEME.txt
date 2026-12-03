@@ -1,0 +1,1 @@
+FASE 5 - FUNDAMENTOS DE PROGRAMACIÓN\nEstudiante: OLMER JESÚS ACEROS VARGAS\nGrupo: 213022A_2204\n\nIncluye informe Word y PDF, código Python, diagrama Mermaid y lista de evidencias pendientes.\n\nIMPORTANTE: aún debes crear el repositorio público de GitHub, publicar el video en YouTube y reemplazar los enlaces pendientes del informe. La guía exige ambas evidencias.\n
